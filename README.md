@@ -1,2 +1,2 @@
-# NKHC
-Navchetana Kendra Backend Automation &amp; Web/App Development.
+# NK
+Navchetana Wellness &amp; Web/App Development.
